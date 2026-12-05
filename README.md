@@ -57,20 +57,9 @@
 
 ---
 
-## Sobre Mí & Trayectoria Profesional
+## Sobre Mí
 
 Ingeniero de software especializado en **Solidity, DeFi y el ecosistema Ethereum/EVM**. Mi trayectoria abarca el diseño e implementación de arquitecturas complejas como **DAOs**, colecciones de **NFTs**, tokenización de activos del mundo real (**RWA**), emisión de **stablecoins**, sistemas de pagos transfronterizos, mecanismos avanzados de **staking** (`ERC-4626`) y **tokenomics**. Destaco por el despliegue y operación de redes **L1/L2** (desde consorcios permisionados hasta redes públicas PoW) y por una sólida experiencia liderando plataformas de medios de alto tráfico y ejerciendo la docencia en ciencias de la computación.
-
-| Período | Rol | Organización |
-| :--- | :--- | :--- |
-| **Ene. 2026 – Presente** | Docente de Diplomado Blockchain, IA y Robótica | **Universidad de Santiago de Chile (USACH)** |
-| **Ene. 2023 – Ene. 2025** | Ingeniero Blockchain de Contratos Inteligentes | **Realt.co** |
-| **Ene. 2018 – Ene. 2020** | Ingeniero de Software Senior y Scrum Master | **Altera S.A.** |
-| **Ene. 2017 – Ene. 2018** | Ingeniero de Software Senior | **PlanOK Latam** |
-| **Ene. 2016 – Dic. 2016** | Profesor de Escuela de Ingeniería | **Duoc UC** |
-| **Ene. 2015 – Ene. 2016** | Jefe de Desarrollo y Operaciones Tecnológicas | **La Cuarta (Medio de Comunicación)** |
-| **Ene. 2014 – Ene. 2015** | Gerente de Desarrollo de Software | **BioBioChile** |
-| **Ene. 2008 – Ene. 2014** | Jefatura de Proyectos TI e Ingeniería Full-Stack | **Grupo Copesa · NED Media Works · eClass · Moovmedia · Epunto** |
 
 ---
 
@@ -110,12 +99,12 @@ Ingeniero de software especializado en **Solidity, DeFi y el ecosistema Ethereum
 
 <div align="center">
 
-[![Trofeos de GitHub](https://github-profile-trophy.vercel.app/?username=cjbaezilla&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/cjbaezilla)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cjbaezilla&theme=tokyonight" alt="Resumen de perfil y contribuciones de cjbaezilla" />
 
 <br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=cjbaezilla&show_icons=true&theme=tokyonight&locale=es&hide_border=true" alt="Estadísticas de GitHub de cjbaezilla" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cjbaezilla&layout=compact&theme=tokyonight&locale=es&hide_border=true" alt="Lenguajes más usados por cjbaezilla" height="175" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cjbaezilla&theme=tokyonight" alt="Estadísticas de GitHub de cjbaezilla" height="175" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cjbaezilla&theme=tokyonight" alt="Lenguajes más usados por cjbaezilla" height="175" />
 
 <br />
 
@@ -308,12 +297,7 @@ Código fuente funcional, laboratorios on-chain e implementaciones reales public
 
 ---
 
-## Libros, Certificaciones y Hackatones
-
-### Libros Publicados
-- [**ERC-4626 Tokenized Vault Standard**](https://a.co/d/dhWmOHr) (*Edición Kindle, Español e Inglés*) — Curso completo para la implementación, modelamiento y seguridad de bóvedas tokenizadas de rendimiento en Solidity.
-- [**Tu Primera Billetera Digital: De 0 a MetaMask**](https://jardindelconocimiento.com/curso-metamask-principiante/) (*LaTeX y Web Interactiva*) — Guía progresiva de 21 capítulos sobre seguridad Web3, pools de liquidez y optimización de gas.
-- [**WordPress Multisite using Nginx**](https://a.co/d/iQtBYvF) (*Edición Kindle*) — Despliegue de redes multisitio sobre Nginx y MySQL en Ubuntu.
+## Certificaciones y Hackatones
 
 ### Certificaciones
 - [**Certified Smart Contract Developer**](https://certificates.blockchain-council.org/0e592af0-a148-48e6-92f3-872378740fd7#acc.TbXe3hm9) — *Blockchain Council* (2020)
